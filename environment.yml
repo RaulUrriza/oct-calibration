@@ -1,0 +1,31 @@
+name: oct-calibration
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+
+  # Numerics and data
+  - numpy
+  - scipy
+  - pandas
+
+  # Plotting and notebook interactivity
+  - matplotlib
+  - ipympl          # interactive plots in Jupyter (%matplotlib widget)
+  - ipywidgets
+  - jupyterlab
+
+  # Imaging (B-scans, volumes, processing)
+  - scikit-image
+  - opencv
+  - tifffile
+  - h5py
+
+  # Utilities
+  - tqdm            # progress bars when reading many files
+  - numba           # speed up processing loops (FFT, k-linear resampling...)
+
+  - pip
+  - pip:
+      - npTDMS      # LabVIEW .tdms files
+      - lvm_read    # LabVIEW .lvm files (Write to Measurement File)
